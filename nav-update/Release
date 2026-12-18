@@ -5,7 +5,7 @@ Codename: stable
 Architectures: all
 Components:
 Description: NAV OS signed update channel
-Date: Fri, 18 Dec 2026 13:37:31 +0000
+Date: Fri, 18 Dec 2026 13:51:17 +0000
 SHA256:
- 30d15785f9cbee3114a533322585223047fbe62e9e9c620ce1704504f9d1f989 454 Packages
- ad04613d96576e7012c04789ad12fa224a608d011fad02941a4add9059f62e42 342 Packages.gz
+ 3570b518443290f3577057a6674c9de051169b4401f5b5fac340eebe71049986 454 Packages
+ 16fd00cce66725b8c8a8c52faa819c39999f2b4089a90cadcff21b6d23b5447c 340 Packages.gz

@@ -1,12 +1,12 @@
 Package: nav-os-release
-Version: 1.0.1
+Version: 1.0.2
 Architecture: all
 Maintainer: NAV OS <updates@nav-os.invalid>
-Filename: ./nav-os-release_1.0.1_all.deb
-Size: 624
-MD5sum: e42bdc89958a377cea16261ac1a7c20d
-SHA1: e488b4eac4637d76937bad02272a9c0ce78e7ac9
-SHA256: fd2328578b5655f63128c2c4a6b094465a8f68e5907b5b532fe0079be1764576
+Filename: ./nav-os-release_1.0.2_all.deb
+Size: 628
+MD5sum: ad1498d70beba9eea9f5568222b2e6e5
+SHA1: ed9ecfb67b4f7d8585ccf2959abecfb6f3d4199a
+SHA256: f7eca5f0bb5cf1812406a84b26ad4c49b914eaf13aedbd79e6cabe5b47636f48
 Section: misc
 Priority: optional
 Description: NAV OS release identity file
