@@ -12,3 +12,19 @@ Priority: optional
 Description: NAV OS release identity file
  Ships /etc/nav-os-release, the machine readable NAV OS version.
 
+Package: nav-updater
+Version: 1.0.0
+Architecture: all
+Maintainer: NAV OS <updates@nav-os.invalid>
+Depends: apt, ca-certificates
+Filename: ./nav-updater_1.0.0_all.deb
+Size: 3064
+MD5sum: 078d1bc338d6bf6017f89738123b5e18
+SHA1: 4a2bb0be11722bc7f10748c3329965e234be60e1
+SHA256: 8d7ad00e094ffe0af6da7fd1967c6420ba84ef40fb94b6ee563bee219dbd6034
+Section: admin
+Priority: optional
+Description: NAV OS update channel client
+ Adds the signed NAV OS update source and a daily check that records which
+ NAV packages have newer versions. It never installs anything by itself.
+
