@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: NAV
+Label: NAV OS Updates
+Suite: stable
+Codename: stable
+Architectures: all
+Components:
+Description: NAV OS signed update channel
+Date: Fri, 18 Dec 2026 13:37:31 +0000
+SHA256:
+ 30d15785f9cbee3114a533322585223047fbe62e9e9c620ce1704504f9d1f989 454 Packages
+ ad04613d96576e7012c04789ad12fa224a608d011fad02941a4add9059f62e42 342 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEECQHsl97H47ALLs+FyvgjIMUzGpkFAmslNxsACgkQyvgjIMUz
+Gpk6Fg/+P2+DkdyFpbs4ZcWMNPIEUy1wAzptEe+7lSuUxdFZQAIk1gQVVB2MWDYV
+/4d+/59WOnfkfrG47xRYjXDsfUu8fRVnTSisoxj5ZqxJ4PcA44+YjgkeYz68U7sQ
+cT85VNBPEtOxNxUp0ufELtXHpLTrtVTUiWkfiwwDrmiojq0ngPFyND0v8OLrMzhd
+zKc/YuPtXyqJtW5uQTsWYwvXwoabTSrHw2vCWTkcC92TUNWC7lWGFHnXUX61h+Nf
+GWnmiCNTT3GMJkw1r1/Ays14YcZ2CaSOUICqSJK3dHGbRSw9ppXnt1BkspH2vV8P
+CBnbmznP6kmLqj+5mX60zK0qr3zz+gcQ9fZY6IYBYp582qEGuAP+WPeXdwByvYxo
+N3YQENB0KP7Uy8lnEgaCJ0T6SXW/CxDEyg15v+Ou/2ZknBXRfoWrNYzoi6Al0avy
+IMtMld/Hkw378Q6XK2D3qfRYFJTgxg1ii7moCVjXh88buyzl/XzVtYaWs2meZ7qG
+HNmtQ9sNnIQFyhPjTEtWV5e0nfhjNXaeNiiBkjWknEaoRypyWcZMEucg0f7qSqNc
+zZBkn2VVreS2+TxKXnkZdkeUfVZJh0+52bMaeUzp9Lwrg14OuQ8yU8XdQDQMAjjK
+QbJiDtYiuxEti5cw1Xu6rxUjQWSr7rx+UgQebyGTXj1gh4SFFrc=
+=Yp23
+-----END PGP SIGNATURE-----
