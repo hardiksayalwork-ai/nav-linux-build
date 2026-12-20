@@ -224,6 +224,43 @@ MD5sum: 3a69f15c7354b96bb328e78052cd395e
 SHA1: 6f618373b6304252410975e23da098ec17b67f43
 SHA256: 17e055e1f97cad32a96fab511b0f7d1098eaf1e1303d8315ee4eb0cf49b63ae0
 
+Package: nav-login
+Version: 1.0.5
+Architecture: amd64
+Maintainer: NAV OS <updates@nav-os.invalid>
+Section: admin
+Priority: optional
+Depends: libc6, libpam-runtime, libpam-modules, systemd
+Recommends: nav-shell
+Description: NAV greeter and login plumbing
+ The login layer as files: password helper, greeter and setup preflight
+ checks, PAM policies, greetd configuration, the greeter account and its
+ runtime directory, and the nav-login unit. Nothing here is enabled by
+ installing it: the unit carries no [Install] section and greetd is not a
+ dependency, so activation stays an image decision.
+Filename: ./nav-login_1.0.5_amd64.deb
+Size: 20860
+MD5sum: 0d9f599d7bbc779cd08239791fafd2d2
+SHA1: ac393d4ac9535a6acb1c45681e7cbc756dfc41af
+SHA256: 6b0289b21c85b2edd80a780a493611b1c0de454f068c71ff06fb9ca931401d5c
+
+Package: nav-qt-prefix
+Version: 1.0.5
+Architecture: amd64
+Maintainer: NAV OS <updates@nav-os.invalid>
+Section: libs
+Priority: optional
+Depends: libqt6core6t64, libqt6gui6, libqt6qml6, libqt6quick6, libqt6quickcontrols2-6, libqt6quicktemplates2-6, libqt6quickshapes6, libqt6network6, libqt6dbus6, libqt6svg6, libqt6opengl6, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window
+Description: NAV Qt prefix layout at /opt/qt6
+ NAV binaries embed qt.conf with Prefix=/opt/qt6. This package provides that
+ path as symlinks into the archive Qt, so the image ships no hand-built Qt and
+ the declared dependencies are the whole story.
+Filename: ./nav-qt-prefix_1.0.5_amd64.deb
+Size: 898
+MD5sum: 49028007c80e89760a938145d794383d
+SHA1: 48d820e77602e1225b74bb0d4a21a07abbdb19a9
+SHA256: 0c64cf512a8272e484b0dec647440ae313b04c3f72cb8dec59b0fafce8ee83df
+
 Package: nav-shell
 Version: 1.0.5
 Architecture: amd64
