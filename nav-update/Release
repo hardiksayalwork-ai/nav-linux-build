@@ -2,10 +2,16 @@ Origin: NAV
 Label: NAV OS Updates
 Suite: stable
 Codename: stable
-Architectures: all
+Architectures: all amd64
 Components:
 Description: NAV OS signed update channel
-Date: Fri, 18 Dec 2026 14:02:16 +0000
+Date: Sun, 20 Dec 2026 15:03:13 UTC
+MD5Sum:
+ db7e6069d7dd5f34bb97a02349ed2618 20387 Packages
+ ae32cbbe26207684ac3b271b79dd6956 3244 Packages.gz
+SHA1:
+ ebfcba8afa0562d7eb6bda47b8d528a938b5b00d 20387 Packages
+ 5a075a775970bfc35f98dcacde7468ab2fa3c0d4 3244 Packages.gz
 SHA256:
- 5029856314e960c5039bb73ca947c92bb06b5992059ab5de4ac6e7e892f3f409 1017 Packages
- 7aac51df6626274234d7021114e2da307f24e02e66e534d8adbc253f46a8c813 585 Packages.gz
+ 0ccfde6b030b19347d9f1d3de5d6508c7ea8f9015c71e9f018384311c1998976 20387 Packages
+ a5c391bde71ef74b15e56026b2d627c1a9eb3c5cc00b35ec24a0a8ee18ba0414 3244 Packages.gz

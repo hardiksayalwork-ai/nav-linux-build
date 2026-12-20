@@ -5,26 +5,32 @@ Origin: NAV
 Label: NAV OS Updates
 Suite: stable
 Codename: stable
-Architectures: all
+Architectures: all amd64
 Components:
 Description: NAV OS signed update channel
-Date: Fri, 18 Dec 2026 14:02:16 +0000
+Date: Sun, 20 Dec 2026 15:03:13 UTC
+MD5Sum:
+ db7e6069d7dd5f34bb97a02349ed2618 20387 Packages
+ ae32cbbe26207684ac3b271b79dd6956 3244 Packages.gz
+SHA1:
+ ebfcba8afa0562d7eb6bda47b8d528a938b5b00d 20387 Packages
+ 5a075a775970bfc35f98dcacde7468ab2fa3c0d4 3244 Packages.gz
 SHA256:
- 5029856314e960c5039bb73ca947c92bb06b5992059ab5de4ac6e7e892f3f409 1017 Packages
- 7aac51df6626274234d7021114e2da307f24e02e66e534d8adbc253f46a8c813 585 Packages.gz
+ 0ccfde6b030b19347d9f1d3de5d6508c7ea8f9015c71e9f018384311c1998976 20387 Packages
+ a5c391bde71ef74b15e56026b2d627c1a9eb3c5cc00b35ec24a0a8ee18ba0414 3244 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEECQHsl97H47ALLs+FyvgjIMUzGpkFAmslPOgACgkQyvgjIMUz
-Gpn3KBAAt12L9Xlsc+vgdSpH5ha4rg/T8aSA8uEiKFt0Pz9NFaeGKITkRfHi33XP
-adHF8BjWexY53tpVI9uc18pFtfn80MtOmN1jgzTvW29aB02Qww/Gvc52UC1IKWDv
-Aas0A065T1epODNsPxCPvCsLmJ25AXj/svJLz2Xdw0oXfyaZcd/NhdhFRAC866v3
-u+srD7cTdp1Cj+p66Fin4vMIpZA5nn0c1RQwzzONXx0CDma+95lbauBeweKIToZO
-XoS7TKugs5Y6Uc3i7yB+VjT5EeH/uXX3AWAqGjKxXErJf7qPkkwm1L03b2HT0dm8
-/VsIF83LcEd+gbkO/zUxrp9sDiimSujuSFmETaX57+KYraUkwJQ/my4J6GQqDR8Y
-G7k6igwrwDhk+Ahn80FCuQWNkOmtnXSV71Hv6mCMqfGN+SuQdzj8TG9dWljt5zdL
-85GJVTQTWqLkbr+bNN0TzHmdbh9LXoUH+jl85FbDYgLQ5WlaabFpftHObiWWr+od
-cpNxevr4qTRasxyRkc0H4PK6ogykAFfMsjl1r35jPGlT3HQEJS1hewpzc261atij
-gIKANHLWxax75i5tzcOYUAhJhrIE2uqMIOlY9M4AGbzxiqSpk0ESWcIz2JsEbLUL
-aIutuFmUaeVYGYtvmnKKvyUzDcR7LavghwDNtiQUi7JjDpopYac=
-=xMJh
+iQIzBAEBCgAdFiEECQHsl97H47ALLs+FyvgjIMUzGpkFAmsn7jEACgkQyvgjIMUz
+Gpm+exAAlLAQrAH7Hyde4dtAmrAfupQkE9fbbQAS8Yc6yn7o9ap61w/UhaDczzAV
+I+dpOZj7BBVeC8whKCQF1DbY9r+frdQ/vCxhqcbdEOQ5s8vQkNB5kkU1+rapevAT
+DIsvNNhl1pPDAnAHmJQaPVDfZ1eKdjcmqehqZSq4VlNDi9qLXdoCD7ocxMK+KRRV
+6WGRxdRMJ6blSrg8LTvebBVE0gpe4gKUj5yFQXSXj8Me5eVhGO5dyOqKYykwM6T5
+sPS88Y3AGTt946UqbBUBjP4pJ/MTXhatIr3EKmRN9OEGq+BoyIsW/PL6aG8a5kN2
++KKZ0Mm5IdS7zUJoyIdq6hKcId+nzy2UMeP7qsowdoENhSPeikcDTJMqtti/hB9T
+TOhPUnuDTecjI6/dx+RnvBPcTDAz+KqxmXf0P44x71zGiDhrm5mMB18viftoqE9v
+yQlbxddzeRYANDx+6JdoGyT0ibAL+4tDLMt8yFk49BpIKxuOXdXJi6LJK7EKux9H
+xMIVHZumn5vCjRJ8pNJ9UBRaL5JWfdWHpxuiUbsyknmJuX5HKxkN7VY82lm1Wxe8
+LdtfmsdzyCcTqd9dfqBAUjPzO48RSbDEvCJr8Qoyv+1uWsC/77zz/TC9LkwTyM17
+nFvAvO5esaWfQu0imt90BBl+mD9dMM+c3qC5FisL+SMGPS52VXU=
+=fZjm
 -----END PGP SIGNATURE-----
